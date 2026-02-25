@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern To-Do List</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1>To-Do List</h1>
+        <p>Stay organized and get things done.</p>
+      </header>
+
+      <form id="todo-form" class="todo-form" autocomplete="off">
+        <label for="todo-input" class="sr-only">Add a new task</label>
+        <input
+          id="todo-input"
+          type="text"
+          name="task"
+          placeholder="What do you need to do?"
+          required
+        />
+        <button type="submit">Add Task</button>
+      </form>
+
+      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+    </main>
+
+    <template id="todo-item-template">
+      <li class="todo-item">
+        <label class="todo-item__label">
+          <input type="checkbox" class="todo-item__checkbox" />
+          <span class="todo-item__text"></span>
+        </label>
+        <button type="button" class="todo-item__delete" aria-label="Delete task">Delete</button>
+      </li>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
